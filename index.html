@@ -134,12 +134,12 @@ img[hidden]{display:none}
 </header>
 <section id="invitation" class="message"><p class="eyebrow">YOU ARE INVITED</p><div class="sprig" aria-hidden="true">❦</div><h2>함께여서 더 소중한 날</h2><div class="prose">작은 손을 처음 마주 잡았던 날부터<br>하루하루가 선물 같았습니다.<br><br>사랑 속에 자란 우리 윤오가<br>어느덧 첫 번째 생일을 맞이합니다.<br><br>윤오의 첫 걸음을 응원해 주실<br>소중한 분들을 초대합니다.<br>함께 오셔서 따뜻한 축복을 나눠 주세요.</div><div class="divider"></div><p class="parents">윤오 엄마 아빠 드림</p></section>
 <section id="gallery" class="gallery-section"><p class="eyebrow">LITTLE MOMENTS, BIG LOVE</p><h2>매일 더 사랑스러운 너</h2><p class="gallery-intro">웃음으로 가득 채운 우리의 하루하루</p><div class="photo-grid">
-  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 1 크게 보기" disabled><img alt="윤오의 첫돌 사진 1" loading="lazy" hidden></button>
-  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 2 크게 보기" disabled><img alt="윤오의 첫돌 사진 2" loading="lazy" hidden></button>
-  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 3 크게 보기" disabled><img alt="윤오의 첫돌 사진 3" loading="lazy" hidden></button>
-  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 4 크게 보기" disabled><img alt="윤오의 첫돌 사진 4" loading="lazy" hidden></button>
-  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 5 크게 보기" disabled><img alt="윤오의 첫돌 사진 5" loading="lazy" hidden></button>
-  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 6 크게 보기" disabled><img alt="윤오의 첫돌 사진 6" loading="lazy" hidden></button>
+  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 1 크게 보기" disabled><img alt="한복을 입고 사과를 든 채 활짝 웃는 윤오" style="object-position:54% center" loading="lazy" hidden></button>
+  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 2 크게 보기" disabled><img alt="거울에 비친 50일 된 윤오" loading="lazy" hidden></button>
+  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 3 크게 보기" disabled><img alt="엄마 아빠 품에 안긴 50일 된 윤오" style="object-position:42% center" loading="lazy" hidden></button>
+  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 4 크게 보기" disabled><img alt="윤오와 엄마 아빠가 함께 찍은 첫돌 전신 사진" style="object-position:center 55%" loading="lazy" hidden></button>
+  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 5 크게 보기" disabled><img alt="백일상 앞에서 하늘색 한복을 입은 윤오" style="object-position:35% center" loading="lazy" hidden></button>
+  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 6 크게 보기" disabled><img alt="볼을 맞댄 윤오와 엄마 아빠의 첫돌 가족사진" loading="lazy" hidden></button>
 </div><p class="gallery-hint" hidden>사진을 누르면 크게 볼 수 있어요</p></section><section id="date">
   <p class="eyebrow">A DAY TO REMEMBER</p>
   <h2>윤오의 특별한 하루</h2>
@@ -5694,7 +5694,14 @@ music.play().then(syncMusic).catch(syncMusic);
 // 사진을 올린 뒤 각 빈 문자열에 저장소 기준 경로를 넣으세요.
 const photos = {
   cover: 'assets/cover.jpg',
-  gallery: ['', '', '', '', '', ''],
+  gallery: [
+    'assets/gallery/first-birthday.webp',
+    'assets/gallery/50-days-mirror.webp',
+    'assets/gallery/50-days-family.webp',
+    'assets/gallery/first-birthday-family-portrait.webp',
+    'assets/gallery/100-days.webp',
+    'assets/gallery/first-birthday-family.webp',
+  ],
   closing: '',
 };
 
