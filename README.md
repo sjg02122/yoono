@@ -13,6 +13,6 @@
 2. `index.html`의 `const photos`에서 원하는 사진 자리에 파일 경로를 입력합니다. 예를 들어 `cover: 'assets/cover.jpg'`를 넣으면 표지 사진이 표시됩니다.
 3. `gallery`의 여섯 값은 화면에 보이는 순서입니다. `closing`은 마지막 감사 화면의 사진입니다. 빈 문자열로 둔 자리는 빈칸으로 표시됩니다.
 
-카카오톡 등에서 사용할 링크 미리보기 사진은 `index.html`의 `<head>`에 `og:image` 메타 태그를 추가하고 게시된 사진의 전체 HTTPS 주소를 넣습니다.
+공유 미리보기는 `assets/share-card.jpg`를 사용합니다. 다른 사진이나 카드를 쓰려면 `index.html`의 `og:image`에 그 이미지의 전체 HTTPS 주소를 넣고 이미지 크기와 대체 문구도 맞춥니다.
 
 행사 일시나 장소를 바꿀 때는 초대장 HTML과 기본 캘린더용 \`yoono-first-birthday.ics\`의 일정 정보도 함께 업데이트합니다.
