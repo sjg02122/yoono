@@ -57,6 +57,8 @@ h2{font-size:26px;font-weight:400;letter-spacing:3px;margin:0 0 30px}
 .countdown strong{color:var(--blue);font-size:18px;margin:0 5px}
 .button{border:1px solid var(--line);background:transparent;color:var(--blue);border-radius:3px;display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;text-decoration:none;font:12px 'Noto Sans KR',sans-serif;min-height:46px;gap:8px}
 .full{width:100%;margin-top:22px}
+.calendar-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:22px}
+.calendar-actions .button{padding:10px 8px;font-size:14px;text-align:center}
 .location{background:var(--sky-soft)}
 .venue{font-size:22px;margin:0 0 12px}
 .address{font:13px/1.8 'Noto Sans KR',sans-serif;color:var(--muted)}
@@ -142,7 +144,10 @@ img[hidden]{display:none}
     <span></span><span></span><span></span><span></span><span></span><span class="selected" aria-label="1일 돌잔치">1</span><span>2</span><span class="sun">3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span class="sun">10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span class="sun">17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span class="sun">24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span class="sun">31</span><span></span><span></span><span></span><span></span><span></span><span></span>
   </div>
   <p id="countdown" class="countdown"></p>
-  <button class="button full" id="calendar-save" type="button">＋ 달력에 일정 담기</button>
+  <div class="calendar-actions" role="group" aria-label="달력에 일정 담기">
+    <a class="button" id="google-calendar" target="_blank" rel="noopener noreferrer">구글 캘린더에 추가</a>
+    <a class="button" href="yoono-first-birthday.ics">기본 캘린더에 추가</a>
+  </div>
 </section>
 <section id="location" class="location">
   <p class="eyebrow">LOCATION</p>
@@ -250,29 +255,21 @@ document.getElementById('share').onclick = async () => {
   }
 };
 
-document.getElementById('calendar-save').onclick = () => {
-  const startUtc = new Date(eventStart.dateTime).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
-  const content = [
-    'BEGIN:VCALENDAR',
-    'VERSION:2.0',
-    'PRODID:-//YOONO//First Birthday//KO',
-    'CALSCALE:GREGORIAN',
-    'BEGIN:VEVENT',
-    'UID:yoono-first-birthday@sjg02122.github.io',
-    'DTSTAMP:20261203T065223Z',
-    `DTSTART:${startUtc}`,
-    'SUMMARY:윤오의 첫 번째 생일',
-    `LOCATION:${eventVenue} · ${eventAddress}`,
-    'DESCRIPTION:윤오의 돌잔치에 초대합니다.',
-    'END:VEVENT',
-    'END:VCALENDAR',
-    '',
-  ].join('\r\n');
-  const url = URL.createObjectURL(new Blob([content], { type: 'text/calendar;charset=utf-8' }));
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = '윤오-첫-생일.ics';
-  link.click();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
-};
+function calendarTimestamp(date) {
+  return date.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
+}
+
+const calendarStart = new Date(eventStart.dateTime);
+// 구글 캘린더 편집 화면에는 수정할 수 있는 1시간 일정을 미리 채웁니다.
+const calendarEnd = new Date(calendarStart.getTime() + 60 * 60 * 1000);
+const googleCalendar = new URL('https://calendar.google.com/calendar/render');
+googleCalendar.search = new URLSearchParams({
+  action: 'TEMPLATE',
+  text: '윤오의 첫 번째 생일',
+  dates: calendarTimestamp(calendarStart) + '/' + calendarTimestamp(calendarEnd),
+  ctz: 'Asia/Seoul',
+  location: eventVenue + ' · ' + eventAddress,
+  details: document.querySelector('meta[property="og:url"]').content,
+});
+document.getElementById('google-calendar').href = googleCalendar.href;
 </script></body></html>
