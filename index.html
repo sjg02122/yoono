@@ -94,7 +94,7 @@ body:before{content:'You are our sunshine.'}
 nav{gap:22px;background:var(--paper);font-size:10px;letter-spacing:1px}
 .hero{padding:36px 25px 38px;background:radial-gradient(ellipse at top,var(--sand) 0, var(--paper) 65%)}
 .hero .intro{font-size:11px;letter-spacing:2px;color:var(--muted)}.hero h1{font-size:33px;letter-spacing:4px;line-height:1.5}.hero h1 br{display:block}.hero h1 strong{color:var(--brown)}.english{font-size:12px;margin:10px 0 25px}
-.hero-photo{position:relative;margin:0 auto 28px;max-width:400px}.hero-photo img{display:block;width:100%;height:auto;border-radius:150px 150px 12px 12px;filter:brightness(1.09) saturate(1.04)}
+.hero-photo{position:relative;margin:0 auto 28px;max-width:400px}.hero-photo img{display:block;width:100%;height:auto;border-radius:150px 150px 12px 12px}
 .photo-sticker{position:absolute;right:-8px;bottom:22px;background:var(--warm-highlight);color:var(--ink);border:4px solid var(--paper);border-radius:50%;padding:22px 12px;font-style:italic;transform:rotate(-12deg);font-size:16px}
 .message{background:var(--sand-soft)}.sprig{color:var(--brown)}.eyebrow{color:var(--brown)}.location{background:#f1e8dc}.button{background:var(--paper);border-color:var(--line);border-radius:8px}.calendar .selected{background:var(--warm-highlight)}.gallery-section{padding:65px 22px;background:var(--paper)}.gallery-section h2{font-size:24px;margin-bottom:15px}.gallery-intro{font-size:12px;color:var(--muted);margin-bottom:28px}
 .photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -129,7 +129,7 @@ img[hidden]{display:none}
 <header class="hero" style="text-align:center">
 <p class="intro">반짝반짝, 윤오의 첫 번째 생일</p>
 <h1><strong>윤오</strong>의<br>첫 번째 생일</h1><p class="english">Yoono's First Birthday</p>
-<div class="hero-photo empty-photo"><img id="cover-photo" alt="윤오의 첫돌 표지 사진" width="961" height="1440" fetchpriority="high" hidden><span class="photo-sticker">My Birthday Party</span></div>
+<div class="hero-photo empty-photo"><img id="cover-photo" alt="한복을 입고 활짝 웃는 윤오" width="1080" height="1620" fetchpriority="high" hidden><span class="photo-sticker">My Birthday Party</span></div>
 <p class="date">2027. 01. 01. FRI<br>오전 11시 30분</p><p class="place">63뷔페 파빌리온 용산</p><a class="scroll" href="#invitation" aria-label="초대의 글 보기">↓</a>
 </header>
 <section id="invitation" class="message"><p class="eyebrow">YOU ARE INVITED</p><div class="sprig" aria-hidden="true">❦</div><h2>함께여서 더 소중한 날</h2><div class="prose">작은 손을 처음 마주 잡았던 날부터<br>하루하루가 선물 같았습니다.<br><br>사랑 속에 자란 우리 윤오가<br>어느덧 첫 번째 생일을 맞이합니다.<br><br>윤오의 첫 걸음을 응원해 주실<br>소중한 분들을 초대합니다.<br>함께 오셔서 따뜻한 축복을 나눠 주세요.</div><div class="divider"></div><p class="parents">윤오 엄마 아빠 드림</p></section>
@@ -3656,7 +3656,7 @@ music.src = 'data:audio/mpeg;base64,' + birthdayRecording;
 music.play().then(syncMusic).catch(syncMusic);
 // 사진을 올린 뒤 각 빈 문자열에 저장소 기준 경로를 넣으세요.
 const photos = {
-  cover: '',
+  cover: 'assets/cover.jpg',
   gallery: ['', '', '', '', '', ''],
   closing: '',
 };
