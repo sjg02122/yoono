@@ -17,4 +17,4 @@
 
 행사 일시나 장소를 바꿀 때는 초대장 HTML과 기본 캘린더용 \`yoono-first-birthday.ics\`의 일정 정보도 함께 업데이트합니다.
 
-배경음악은 Nesrality의 [Happy Birthday – Jazz Piano Style](https://pixabay.com/music/special-occasions-happy-birthday-jazz-piano-style-117256/)입니다. [Pixabay 콘텐츠 라이선스](https://pixabay.com/service/license-summary/)에 따라 초대장 안에서 재생합니다.
+배경음악은 HitsLab의 [Birthday – Happy Birthday](https://pixabay.com/music/special-occasions-birthday-happy-birthday-300687/)입니다. [Pixabay 콘텐츠 라이선스](https://pixabay.com/service/license-summary/)에 따라 초대장 안에서 재생합니다.
