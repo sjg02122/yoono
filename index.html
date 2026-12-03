@@ -2,9 +2,9 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>이로의 첫 번째 생일에 초대합니다</title>
-<meta name="description" content="2026년 12월 13일 일요일 오전 11시 · 플레이스 플로라 · 이로의 돌잔치에 초대합니다.">
-<meta property="og:image" content="https://campingmap.github.io/iro/assets/iro-01.jpg"><meta property="og:title" content="이로의 첫 번째 생일"><meta property="og:description" content="12월 13일 일요일 오전 11시 · 플레이스 플로라. 소중한 분들을 초대합니다."><meta name="theme-color" content="#faf7f0">
+<title>윤오의 첫 번째 생일에 초대합니다</title>
+<meta name="description" content="2026년 12월 13일 일요일 오전 11시 · 플레이스 플로라 · 윤오의 돌잔치에 초대합니다.">
+<meta property="og:url" content="https://sjg02122.github.io/yoono/"><meta property="og:title" content="윤오의 첫 번째 생일"><meta property="og:description" content="12월 13일 일요일 오전 11시 · 플레이스 플로라. 소중한 분들을 초대합니다."><meta name="theme-color" content="#faf7f0">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500&display=swap');
 :root{--paper:#faf7f0;--ink:#524c41;--olive:#7d8768;--line:#ddd8ca;--accent:#b39065}
@@ -89,27 +89,43 @@ dialog{border:0;padding:0;background:#fffdf8;max-width:min(94vw,600px);max-heigh
 .venue-map .root_daum_roughmap > .cont,.venue-map .wrap_controllers{display:none!important}
 
 .music-toggle{position:fixed;right:max(14px,calc((100vw - 500px)/2 + 14px));bottom:18px;z-index:30;border:1px solid #e5d3a5;border-radius:28px;background:#fff8e8f5;color:#796440;padding:12px 17px;box-shadow:0 3px 14px #59441a18;font:12px 'Noto Sans KR',sans-serif;min-height:44px}.music-toggle[aria-pressed="true"]{background:#ffedba}
+
+img[hidden]{display:none}
+.empty-photo{background:#fff9ee;border:1px solid #ede5d5}
+.hero-photo.empty-photo{aspect-ratio:2/3;border-radius:150px 150px 12px 12px}
+.photo-button.empty-photo{min-height:225px;cursor:default}
+.photo-button.empty-photo:first-child{aspect-ratio:4/5;max-height:460px}
+.photo-button.empty-photo:last-child{min-height:310px}
+.closing-photo-frame.empty-photo{width:190px;height:190px;margin:0 auto 32px;border-radius:50%;border:7px solid #fff1d4}
+@media(max-width:370px){.photo-button.empty-photo{min-height:190px}}
 </style>
 </head>
 <body>
 <audio id="birthday-music" src="assets/birthday-music-box.wav" preload="auto" autoplay loop></audio>
 <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false" aria-label="생일 축하 오르골 음악 켜기">♫ 음악 켜기</button>
 <main>
-<nav aria-label="초대장 메뉴"><a href="#invitation">초대의 글</a><a href="#gallery">이로의 순간</a><a href="#date">날짜</a><a href="#location">오시는 길</a></nav>
+<nav aria-label="초대장 메뉴"><a href="#invitation">초대의 글</a><a href="#gallery">윤오의 순간</a><a href="#date">날짜</a><a href="#location">오시는 길</a></nav>
 <header class="hero" style="text-align:center">
-<p class="intro">반짝반짝, 이로의 첫 번째 생일</p>
-<h1><strong>이로</strong>의<br>첫 번째 생일</h1><p class="english">Iro's First Birthday</p>
-<div class="hero-photo"><img src="assets/iro-01.jpg" alt="왕관을 쓰고 환하게 웃는 이로" width="961" height="1440" fetchpriority="high"><span class="photo-sticker">My Birthday Party</span></div>
+<p class="intro">반짝반짝, 윤오의 첫 번째 생일</p>
+<h1><strong>윤오</strong>의<br>첫 번째 생일</h1><p class="english">Yoono's First Birthday</p>
+<div class="hero-photo empty-photo"><img id="cover-photo" alt="윤오의 첫돌 표지 사진" width="961" height="1440" fetchpriority="high" hidden><span class="photo-sticker">My Birthday Party</span></div>
 <p class="date">2026. 12. 13. SUN<br>오전 11시</p><p class="place">플레이스 플로라</p><a class="scroll" href="#invitation" aria-label="초대의 글 보기">↓</a>
 </header>
-<section id="invitation" class="message"><p class="eyebrow">YOU ARE INVITED</p><div class="sprig" aria-hidden="true">❦</div><h2>함께여서 더 소중한 날</h2><div class="prose">작은 손을 처음 마주 잡았던 날부터<br>하루하루가 선물 같았습니다.<br><br>사랑 속에 자란 우리 이로가<br>어느덧 첫 번째 생일을 맞이합니다.<br><br>이로의 첫 걸음을 응원해 주실<br>소중한 분들을 초대합니다.<br>함께 오셔서 따뜻한 축복을 나눠 주세요.</div><div class="divider"></div><p class="parents"><small>아빠</small>원호연 <span aria-hidden="true">·</span> <small>엄마</small>전병주</p></section>
-<section id="gallery" class="gallery-section"><p class="eyebrow">LITTLE MOMENTS, BIG LOVE</p><h2>매일 더 사랑스러운 너</h2><p class="gallery-intro">웃음으로 가득 채운 우리의 하루하루</p><div class="photo-grid"><button class="photo-button" data-photo="assets/iro-08.jpg" aria-label="이로 사진 8 크게 보기"><img src="assets/iro-08.jpg" alt="창가에서 왕관을 쓰고 웃는 이로" loading="lazy" width="961" height="1440"></button><button class="photo-button" data-photo="assets/iro-12.jpg" aria-label="이로 사진 12 크게 보기"><img src="assets/iro-12.jpg" alt="흰 모자를 쓰고 서 있는 이로" loading="lazy" width="1440" height="960"></button><button class="photo-button" data-photo="assets/iro-04.jpg" aria-label="이로 사진 4 크게 보기"><img src="assets/iro-04.jpg" alt="이로의 사랑스러운 생일 사진 4" loading="lazy" width="1440" height="960"></button><button class="photo-button" data-photo="assets/iro-03.jpg" aria-label="이로 사진 3 크게 보기"><img src="assets/iro-03.jpg" alt="우유병 소품을 들고 앉아 있는 이로" loading="lazy" width="961" height="1440"></button><button class="photo-button" data-photo="assets/iro-13.jpg" aria-label="이로 사진 13 크게 보기"><img src="assets/iro-13.jpg" alt="인형과 케이크 옆에 앉아 웃는 이로" loading="lazy" width="1440" height="960"></button><button class="photo-button" data-photo="assets/iro-07.jpg" aria-label="이로 사진 7 크게 보기"><img src="assets/iro-07.jpg" alt="이로의 사랑스러운 생일 사진 7" loading="lazy" width="961" height="1440"></button></div><p class="gallery-hint">사진을 누르면 크게 볼 수 있어요</p></section><section id="date"><p class="eyebrow">A DAY TO REMEMBER</p><h2>이로의 특별한 하루</h2><p class="prose">2026년 12월 13일 일요일<br>오전 11시</p><div class="calendar-head"><strong>12</strong><span>DECEMBER 2026</span></div><div class="calendar" aria-label="2026년 12월 달력"><span class="day sun">SUN</span><span class="day">MON</span><span class="day">TUE</span><span class="day">WED</span><span class="day">THU</span><span class="day">FRI</span><span class="day">SAT</span><span></span><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span class="sun">6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span class="selected" aria-label="13일 돌잔치">13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span class="sun">20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span class="sun">27</span><span>28</span><span>29</span><span>30</span><span>31</span></div><p id="countdown" class="countdown"></p><button class="button full" id="calendar-save">＋ 달력에 일정 담기</button></section>
+<section id="invitation" class="message"><p class="eyebrow">YOU ARE INVITED</p><div class="sprig" aria-hidden="true">❦</div><h2>함께여서 더 소중한 날</h2><div class="prose">작은 손을 처음 마주 잡았던 날부터<br>하루하루가 선물 같았습니다.<br><br>사랑 속에 자란 우리 윤오가<br>어느덧 첫 번째 생일을 맞이합니다.<br><br>윤오의 첫 걸음을 응원해 주실<br>소중한 분들을 초대합니다.<br>함께 오셔서 따뜻한 축복을 나눠 주세요.</div><div class="divider"></div><p class="parents">윤오 엄마 아빠 드림</p></section>
+<section id="gallery" class="gallery-section"><p class="eyebrow">LITTLE MOMENTS, BIG LOVE</p><h2>매일 더 사랑스러운 너</h2><p class="gallery-intro">웃음으로 가득 채운 우리의 하루하루</p><div class="photo-grid">
+  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 1 크게 보기" disabled><img alt="윤오의 첫돌 사진 1" loading="lazy" hidden></button>
+  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 2 크게 보기" disabled><img alt="윤오의 첫돌 사진 2" loading="lazy" hidden></button>
+  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 3 크게 보기" disabled><img alt="윤오의 첫돌 사진 3" loading="lazy" hidden></button>
+  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 4 크게 보기" disabled><img alt="윤오의 첫돌 사진 4" loading="lazy" hidden></button>
+  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 5 크게 보기" disabled><img alt="윤오의 첫돌 사진 5" loading="lazy" hidden></button>
+  <button class="photo-button empty-photo" type="button" aria-label="윤오 사진 6 크게 보기" disabled><img alt="윤오의 첫돌 사진 6" loading="lazy" hidden></button>
+</div><p class="gallery-hint" hidden>사진을 누르면 크게 볼 수 있어요</p></section><section id="date"><p class="eyebrow">A DAY TO REMEMBER</p><h2>윤오의 특별한 하루</h2><p class="prose">2026년 12월 13일 일요일<br>오전 11시</p><div class="calendar-head"><strong>12</strong><span>DECEMBER 2026</span></div><div class="calendar" aria-label="2026년 12월 달력"><span class="day sun">SUN</span><span class="day">MON</span><span class="day">TUE</span><span class="day">WED</span><span class="day">THU</span><span class="day">FRI</span><span class="day">SAT</span><span></span><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span class="sun">6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span class="selected" aria-label="13일 돌잔치">13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span class="sun">20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span class="sun">27</span><span>28</span><span>29</span><span>30</span><span>31</span></div><p id="countdown" class="countdown"></p><button class="button full" id="calendar-save">＋ 달력에 일정 담기</button></section>
 <section id="location" class="location"><p class="eyebrow">LOCATION</p><h2>오시는 길</h2><p class="venue">플레이스 플로라</p><p class="address">대전 동구 회남로 57-54</p><div class="venue-map"><div id="daumRoughmapContainer1793667678312" class="root_daum_roughmap root_daum_roughmap_landing"></div></div><div class="actions"><a class="button" href="https://naver.me/FfsniKqf" target="_blank" rel="noopener noreferrer">네이버지도</a><a class="button" href="https://map.kakao.com/link/map/469902802" target="_blank" rel="noopener noreferrer">카카오맵</a><button class="button" id="copy-address">주소 복사</button></div></section>
-<section class="closing"><img class="closing-photo" src="assets/iro-07.jpg" alt="두 손을 잡고 활짝 웃는 이로" loading="lazy"><p class="eyebrow">WITH LOVE</p><h2>이로의 첫 생일을<br>함께해 주셔서 감사합니다.</h2><p class="prose">오래도록 기억할 따뜻한 날,<br>반가운 마음으로 기다리겠습니다.</p><button class="button full" id="share">초대장 공유하기 ↗</button><p class="footer">IRO'S FIRST BIRTHDAY · 2026</p></section>
+<section class="closing"><div class="closing-photo-frame empty-photo"><img class="closing-photo" id="closing-photo" alt="윤오의 첫돌 마지막 사진" loading="lazy" hidden></div><p class="eyebrow">WITH LOVE</p><h2>윤오의 첫 생일을<br>함께해 주셔서 감사합니다.</h2><p class="prose">오래도록 기억할 따뜻한 날,<br>반가운 마음으로 기다리겠습니다.</p><button class="button full" id="share">초대장 공유하기 ↗</button><p class="footer">YOONO'S FIRST BIRTHDAY · 2026</p></section>
 </main><div id="toast" class="toast" role="status" hidden></div>
 <script charset="UTF-8" class="daum_roughmap_loader_script" src="https://t1.kakaocdn.net/kakaomapweb/roughmap/loader/prod/roughmapLoader.js"></script>
 <script>if(window.daum&&daum.roughmap){new daum.roughmap.Lander({timestamp:"1793667678312",key:"4dbsen4vxzr",mapWidth:"360",mapHeight:"260"}).render();}</script>
-<dialog id="lightbox"><div class="lightbox-bar"><span>이로의 사랑스러운 순간</span><button id="close-photo" aria-label="사진 닫기">×</button></div><img id="large-photo" alt="이로 사진 크게 보기"></dialog><script>
+<dialog id="lightbox"><div class="lightbox-bar"><span>윤오의 사랑스러운 순간</span><button id="close-photo" aria-label="사진 닫기">×</button></div><img id="large-photo" alt="윤오 사진 크게 보기"></dialog><script>
 const music=document.getElementById('birthday-music');
 const musicButton=document.getElementById('music-toggle');
 music.volume=.35;
@@ -117,12 +133,53 @@ function syncMusic(){const playing=!music.paused;musicButton.textContent=playing
 music.addEventListener('play',syncMusic);music.addEventListener('pause',syncMusic);
 musicButton.addEventListener('click',async()=>{if(music.paused){try{await music.play();}catch{toast('음악을 재생할 수 없습니다. 다시 눌러 주세요.');}}else{music.pause();}syncMusic();});
 music.play().then(syncMusic).catch(syncMusic);
-const lightbox=document.getElementById('lightbox');document.querySelectorAll('[data-photo]').forEach(button=>button.addEventListener('click',()=>{document.getElementById('large-photo').src=button.dataset.photo;lightbox.showModal()}));document.getElementById('close-photo').onclick=()=>lightbox.close();lightbox.addEventListener('click',e=>{if(e.target===lightbox)lightbox.close()});
+// 사진을 올린 뒤 각 빈 문자열에 저장소 기준 경로를 넣으세요.
+const photos = {
+  cover: '',
+  gallery: ['', '', '', '', '', ''],
+  closing: '',
+};
 
-function updateCountdown(){const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date());const v=Object.fromEntries(p.map(x=>[x.type,x.value]));const d=Math.round((Date.UTC(2026,11,13)-Date.UTC(+v.year,+v.month-1,+v.day))/86400000);document.getElementById('countdown').textContent=d>0?'이로의 첫 생일까지 '+d+'일 남았습니다.':d===0?'오늘은 이로의 첫 번째 생일잔치 날입니다.':'이로의 첫 생일을 함께해 주셔서 감사합니다.'}updateCountdown();
+function showPhoto(image, path, onLoad = () => {}) {
+  if (!path) return;
+  image.addEventListener('load', () => {
+    image.parentElement.classList.remove('empty-photo');
+    onLoad();
+  }, { once: true });
+  image.addEventListener('error', () => {
+    image.hidden = true;
+  }, { once: true });
+  image.src = path;
+  image.hidden = false;
+}
+
+showPhoto(document.getElementById('cover-photo'), photos.cover);
+showPhoto(document.getElementById('closing-photo'), photos.closing);
+
+const lightbox = document.getElementById('lightbox');
+const largePhoto = document.getElementById('large-photo');
+const galleryHint = document.querySelector('.gallery-hint');
+document.querySelectorAll('.photo-button').forEach((button, index) => {
+  const thumbnail = button.querySelector('img');
+  showPhoto(thumbnail, photos.gallery[index], () => {
+    button.disabled = false;
+    galleryHint.hidden = false;
+  });
+  button.addEventListener('click', () => {
+    largePhoto.src = thumbnail.currentSrc || thumbnail.src;
+    largePhoto.alt = thumbnail.alt;
+    lightbox.showModal();
+  });
+});
+document.getElementById('close-photo').onclick = () => lightbox.close();
+lightbox.addEventListener('click', event => {
+  if (event.target === lightbox) lightbox.close();
+});
+
+function updateCountdown(){const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date());const v=Object.fromEntries(p.map(x=>[x.type,x.value]));const d=Math.round((Date.UTC(2026,11,13)-Date.UTC(+v.year,+v.month-1,+v.day))/86400000);document.getElementById('countdown').textContent=d>0?'윤오의 첫 생일까지 '+d+'일 남았습니다.':d===0?'오늘은 윤오의 첫 번째 생일잔치 날입니다.':'윤오의 첫 생일을 함께해 주셔서 감사합니다.'}updateCountdown();
 let timer;function toast(text){const el=document.getElementById('toast');el.textContent=text;el.hidden=false;clearTimeout(timer);timer=setTimeout(()=>el.hidden=true,3000)}
 async function copy(text,message){try{await navigator.clipboard.writeText(text);toast(message)}catch{window.prompt('아래 내용을 복사해 주세요.',text)}}
 document.getElementById('copy-address').onclick=()=>copy('대전 동구 회남로 57-54 플레이스 플로라','주소를 복사했습니다.');
-document.getElementById('share').onclick=async()=>{const data={title:'이로의 첫 번째 생일',text:'12월 13일 일요일 오전 11시, 플레이스 플로라에서 만나요.',url:location.href.split('#')[0]};if(navigator.share){try{await navigator.share(data)}catch(e){if(e.name!=='AbortError')await copy(data.url,'초대장 링크를 복사했습니다.')}}else await copy(data.url,'초대장 링크를 복사했습니다.')};
-document.getElementById('calendar-save').onclick=()=>{const content=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//IRO//First Birthday//KO','CALSCALE:GREGORIAN','BEGIN:VEVENT','UID:iro-first-birthday-20261213@campingmap.github.io','DTSTAMP:20261103T000000Z','DTSTART:20261213T020000Z','SUMMARY:이로의 첫 번째 생일','LOCATION:플레이스 플로라 · 대전 동구 회남로 57-54','DESCRIPTION:아빠 원호연 · 엄마 전병주. 이로의 돌잔치에 초대합니다.','END:VEVENT','END:VCALENDAR',''].join('\r\n');const url=URL.createObjectURL(new Blob([content],{type:'text/calendar;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='이로-첫-생일.ics';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+document.getElementById('share').onclick=async()=>{const data={title:'윤오의 첫 번째 생일',text:'12월 13일 일요일 오전 11시, 플레이스 플로라에서 만나요.',url:location.href.split('#')[0]};if(navigator.share){try{await navigator.share(data)}catch(e){if(e.name!=='AbortError')await copy(data.url,'초대장 링크를 복사했습니다.')}}else await copy(data.url,'초대장 링크를 복사했습니다.')};
+document.getElementById('calendar-save').onclick=()=>{const content=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//YOONO//First Birthday//KO','CALSCALE:GREGORIAN','BEGIN:VEVENT','UID:yoono-first-birthday-20261213@sjg02122.github.io','DTSTAMP:20261103T000000Z','DTSTART:20261213T020000Z','SUMMARY:윤오의 첫 번째 생일','LOCATION:플레이스 플로라 · 대전 동구 회남로 57-54','DESCRIPTION:윤오의 돌잔치에 초대합니다.','END:VEVENT','END:VCALENDAR',''].join('\r\n');const url=URL.createObjectURL(new Blob([content],{type:'text/calendar;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='윤오-첫-생일.ics';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
 </script></body></html>
