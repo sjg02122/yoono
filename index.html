@@ -3711,10 +3711,10 @@ function updateCountdown() {
   const partyDay = Date.parse(eventStart.dateTime.slice(0, 10));
   const daysLeft = (partyDay - today) / 86400000;
   const message = daysLeft > 0
-    ? `윤오의 첫 생일까지 ${daysLeft}일 남았습니다.`
+    ? `윤오의 첫 생일 파티까지 ${daysLeft}일 남았습니다.`
     : daysLeft === 0
-      ? '오늘은 윤오의 첫 번째 생일잔치 날입니다.'
-      : '윤오의 첫 생일을 함께해 주셔서 감사합니다.';
+      ? '오늘은 윤오의 첫 생일 파티가 열리는 날입니다.'
+      : '윤오의 첫 생일 파티에 함께해 주셔서 감사합니다.';
   document.getElementById('countdown').textContent = message;
 }
 updateCountdown();
