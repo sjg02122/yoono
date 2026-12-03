@@ -16,3 +16,5 @@
 공유 미리보기는 `assets/share-card.jpg`를 사용합니다. 다른 사진이나 카드를 쓰려면 `index.html`의 `og:image`에 그 이미지의 전체 HTTPS 주소를 넣고 이미지 크기와 대체 문구도 맞춥니다.
 
 행사 일시나 장소를 바꿀 때는 초대장 HTML과 기본 캘린더용 \`yoono-first-birthday.ics\`의 일정 정보도 함께 업데이트합니다.
+
+배경음악은 Nesrality의 [Happy Birthday – Jazz Piano Style](https://pixabay.com/music/special-occasions-happy-birthday-jazz-piano-style-117256/)입니다. [Pixabay 콘텐츠 라이선스](https://pixabay.com/service/license-summary/)에 따라 초대장 안에서 재생합니다.
